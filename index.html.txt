@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cover / Hero Section -->
+  <header class="hero">
+    <div class="content">
+      <h2>THE WEDDING OF</h2>
+      <h1>Juwita & Seno</h1>
+      <p>Kepada Bapak/Ibu/Saudara/i:</p>
+      <h3 id="nama-tamu">Nama Tamu</h3>
+      <button id="btn-buka" onclick="bukaUndangan()">Buka Undangan</button>
+    </div>
+  </header>
+
+  <!-- Konten Utama Undangan -->
+  <main id="konten-utama" class="hidden">
+    <!-- Audio Musik Latar -->
+    <audio id="bg-music" loop>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <section class="section">
+      <h2>RSVP & Ucapan</h2>
+      <form id="rsvp-form">
+        <input type="text" id="nama" placeholder="Nama Lengkap" required>
+        
+        <select id="kehadiran" required>
+          <option value="">-- Konfirmasi Kehadiran --</option>
+          <option value="Hadir">Hadir</option>
+          <option value="Tidak Hadir">Tidak Hadir</option>
+        </select>
+        
+        <textarea id="pesan" placeholder="Tulis ucapan atau doa..." rows="4" required></textarea>
+        
+        <button type="submit" id="btn-submit">Kirim Ucapan</button>
+      </form>
+
+      <!-- Daftar Ucapan Masuk -->
+      <div id="daftar-ucapan" class="ucapan-container">
+        <h3>Ucapan Doa</h3>
+        <div id="ucapan-list">Loading ucapan...</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
